@@ -1,0 +1,2 @@
+.searchWrap { border: 1px solid var(--border); border-radius: 12px; padding: 10px; background: #fff; }
+.searchWrap input { width: 100%; padding: 10px; border: none; outline: none; font: inherit; }
